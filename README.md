@@ -1,5 +1,9 @@
 # Job Board Applications Analysis
+<div align="center">
+  <img src="Job Board Applications Analysis.png" width="100%" alt="Job Board Applications Analysis">
+</div>
 
+# Job Board Applications Analysis
 ## Project Overview
 An exploratory data analysis project examining 1,200 student job applications from July to September 2026.
 
